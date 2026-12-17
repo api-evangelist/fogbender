@@ -64,5 +64,99 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fogbender is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://fogbender.com
+Fogbender provides an embeddable team messaging widget designed for B2B customer support. The platform enables businesses to integrate real‑time chat directly into their product, allowing support agents to collaborate with customers across multiple channels. It focuses on secure, scalable communication, offering features such as message threading, file sharing, and analytics to improve support efficiency. Fogbender aims to replace traditional ticketing systems with a conversational experience that can be customized to match brand identity and workflow requirements.
+
+**Areas:** Company · Messaging · Customer Support · B2B · Widget · Chat
+
+## Fogbender on APIs.io
+
+Everything profiled for Fogbender is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fogbender/](https://apis.io/providers/fogbender/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Fogbender API](https://apis.io/apis/fogbender/fogbender-api/) — Fogbender provides a messaging widget API documented at https://fogbender.com/docs. No machine‑readable contract (OpenAPI/GraphQL/etc.) was found.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Fogbender Domain Security](https://apis.io/security/fogbender/fogbender-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://fogbender.com)
+- [Documentation](https://fogbender.com/docs)
+- [Getting started](https://fogbender.com/docs/start-here/getting-started)
+- [Pricing](https://fogbender.com/pricing)
+- [Blog](https://fogbender.com/blog)
+- [Security](https://fogbender.com/security)
+- [Terms of service](https://github.com/fogbender/legal/blob/master/terms-of-service.txt)
+- [Privacy policy](https://github.com/fogbender/legal/blob/master/privacy-policy.txt)
+
+## API Evangelist rating
+
+**Kin Score 20.6** — emerging · rubric 0.38.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 25.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fogbender/](https://apis.io/providers/fogbender/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fogbender: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/fogbender/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
